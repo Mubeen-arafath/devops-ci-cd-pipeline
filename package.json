@@ -1,0 +1,21 @@
+{
+  "name": "devops-ci-cd-pipeline",
+  "version": "1.0.0",
+  "description": "Automated CI/CD pipeline using GitHub Actions and Docker",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mubeen-arafath/devops-ci-cd-pipeline.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Mubeen-arafath/devops-ci-cd-pipeline/issues"
+  },
+  "homepage": "https://github.com/Mubeen-arafath/devops-ci-cd-pipeline#readme"
+}
